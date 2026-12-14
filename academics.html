@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ta'lim dasturlari | Kokand University (KUAF)</title>
+  <link rel="icon" type="image/png" href="kuaf-logo.png">
+  <link rel="stylesheet" href="academics.css">
+</head>
+<body>
+
+  <div class="top-bar">
+    <span>Qo'qon Universiteti Andijon Filiali — Tabiiy Fanlar Fakulteti</span>
+    <span>📞 +998 (74) 223-45-67 | ✉️ ecology@kuaf.uz</span>
+  </div>
+
+  <header>
+    <a href="index.html" class="logo-box">
+      <img src="./kuaflogo.jpg" alt="Kokand University Andijon Filiali" class="ku-official-logo">
+      <div class="dept-title">
+        <span class="uni-name">KOKAND UNIVERSITY</span>
+        <span class="branch-name">Andijon Filiali • Ekologiya va Evolyutsion Biologiya</span>
+      </div>
+    </a>
+    <nav>
+      <a href="index.html">Asosiy</a>
+      <a href="academics.html" class="active">Ta'lim dasturlari</a>
+      <a href="research.html">Ilmiy tadqiqotlar</a>
+      <button id="theme-btn">🌙 Tungi</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1 class="section-title">Ta'lim dasturlari va o'quv rejasi</h1>
+    <p class="subtitle">Kokand University talabalarga nazariy bilimlar bilan birga zamonaviy laboratoriyalar va dala ekspeditsiyalarida ishlash imkoniyatini beradi.</p>
+
+    <div class="tabs">
+      <button class="tab-btn active-tab" onclick="showProgram('bakalavr', this)">Bakalavriat (4 yil)</button>
+      <button class="tab-btn" onclick="showProgram('magistr', this)">Magistratura (2 yil)</button>
+      <button class="tab-btn" onclick="showProgram('amaliyot', this)">Dala Ekspeditsiyalari</button>
+    </div>
+
+    <div id="bakalavr" class="tab-content" style="display: block;">
+      <div class="program-box">
+        <span class="badge">60510100 — BIOLOGIYA VA EKOLOGIYA</span>
+        <h2>Bakalavriat ta'lim yo'nalishi</h2>
+        <p>Ushbu dastur tirik organizmlar tuzilishi, genetika, populyatsiyalar ekologiyasi hamda atrof-muhitni muhofaza qilish texnologiyalarini chuqur o'rgatadi.</p>
+        <div class="info-grid">
+          <div><strong>O'qish muddati:</strong> 4 yil (Kunduzgi)</div>
+          <div><strong>O'qish tili:</strong> O'zbek va Ingliz tillari</div>
+          <div><strong>Kreditlar soni:</strong> 240 ECTS</div>
+        </div>
+      </div>
+    </div>
+
+    <div id="magistr" class="tab-content" style="display: none;">
+      <div class="program-box">
+        <span class="badge">70510102 — EVOLYUTSION BIOLOGIYA</span>
+        <h2>Magistratura mutaxassisligi</h2>
+        <p>Ilmiy tadqiqotlar, bioinformatika, molekulyar evolyutsiya va ekotizimlarni raqamli modellashtirish bo'yicha yuqori malakali mutaxassislar tayyorlanadi.</p>
+        <div class="info-grid">
+          <div><strong>O'qish muddati:</strong> 2 yil</div>
+          <div><strong>Ilmiy rahbarlik:</strong> Professor-doktorlar</div>
+          <div><strong>Kreditlar soni:</strong> 120 ECTS</div>
+        </div>
+      </div>
+    </div>
+
+    <div id="amaliyot" class="tab-content" style="display: none;">
+      <div class="program-box">
+        <span class="badge">AMALIY O'QUV MODULI</span>
+        <h2>Yozgi va kuzgi dala ekspeditsiyalari</h2>
+        <p>Talabalar har o'quv yilida Chotqol biosfera qo'riqxonasi, Andijon suv ombori va Farg'ona vodiysi tog'oldi hududlarida ilmiy amaliyot o'tashadi.</p>
+        <div class="info-grid">
+          <div><strong>Davomiyligi:</strong> Har semestrda 4 hafta</div>
+          <div><strong>Jihozlar:</strong> GPS trekerlar, dala laboratoriyasi</div>
+          <div><strong>Natija:</strong> Ilmiy hisobot va gerbariy</div>
+        </div>
+      </div>
+    </div>
+
+    <h2 class="section-title" style="margin-top: 45px;">Asosiy o'quv fanlari</h2>
+    <table class="course-table">
+      <thead>
+        <tr>
+          <th>Fan kodi</th>
+          <th>Fan nomi</th>
+          <th>Bosqich</th>
+          <th>Kredit</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>BIO-101</td>
+          <td>Umumiy biologiya va sitologiya</td>
+          <td>1-kurs</td>
+          <td>6 ECTS</td>
+        </tr>
+        <tr>
+          <td>ECO-204</td>
+          <td>Populyatsiyalar va ekotizimlar ekologiyasi</td>
+          <td>2-kurs</td>
+          <td>6 ECTS</td>
+        </tr>
+        <tr>
+          <td>GEN-302</td>
+          <td>Molekulyar genetika va evolyutsiya</td>
+          <td>3-kurs</td>
+          <td>8 ECTS</td>
+        </tr>
+        <tr>
+          <td>BIO-405</td>
+          <td>Bioinformatika va ekologik modellashtirish</td>
+          <td>4-kurs</td>
+          <td>6 ECTS</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="apply-section">
+      <h2 class="section-title">Qabul va maslahat uchun ariza qoldiring</h2>
+      <form id="apply-form">
+        <div class="form-row">
+          <input type="text" placeholder="Ism va familiyangiz" required>
+          <input type="tel" placeholder="Telefon raqamingiz (+998...)" required>
+        </div>
+        <select required>
+          <option value="">Yo'nalishni tanlang...</option>
+          <option value="bakalavr">Bakalavriat — Biologiya va Ekologiya</option>
+          <option value="magistr">Magistratura — Evolyutsion Biologiya</option>
+        </select>
+        <button type="submit" class="submit-btn">Ariza yuborish</button>
+      </form>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <a href="index.html" class="logo-box" style="margin-bottom: 12px;">
+          <img src="./kuaflogo.jpg" alt="Kokand University" class="ku-official-logo">
+          <div class="dept-title">
+            <span class="uni-name">KOKAND UNIVERSITY</span>
+            <span class="branch-name">Andijon Filiali</span>
+          </div>
+        </a>
+        <p>Ekologiya va Evolyutsion Biologiya Kafedrasi</p>
+      </div>
+      <div class="footer-col">
+        <h4>Tezkor havolalar</h4>
+        <a href="index.html">Asosiy sahifa</a>
+        <a href="academics.html">Ta'lim dasturlari</a>
+        <a href="research.html">Ilmiy tadqiqotlar</a>
+      </div>
+      <div class="footer-col">
+        <h4>Bog'lanish</h4>
+        <p>Manzil: Andijon shahri, O'zbekiston</p>
+        <p>Telefon: +998 (74) 223-45-67</p>
+        <p>Email: ecology@kuaf.uz</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      © 2026 Kokand University Andijon Filiali (KUAF). Barcha huquqlar himoyalangan.
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

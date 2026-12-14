@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ilmiy tadqiqotlar | Kokand University (KUAF)</title>
+  <link rel="icon" type="image/png" href="kuaf-logo.png">
+  <link rel="stylesheet" href="research.css">
+</head>
+<body>
+
+  <div class="top-bar">
+    <span>Qo'qon Universiteti Andijon Filiali — Tabiiy Fanlar Fakulteti</span>
+    <span>📞 +998 (74) 223-45-67 | ✉️ ecology@kuaf.uz</span>
+  </div>
+
+  <header>
+    <a href="index.html" class="logo-box">
+      <img src="./kuaflogo.jpg" alt="Kokand University Andijon Filiali" class="ku-official-logo">
+      <div class="dept-title">
+        <span class="uni-name">KOKAND UNIVERSITY</span>
+        <span class="branch-name">Andijon Filiali • Ekologiya va Evolyutsion Biologiya</span>
+      </div>
+    </a>
+    <nav>
+      <a href="index.html">Asosiy</a>
+      <a href="academics.html">Ta'lim dasturlari</a>
+      <a href="research.html" class="active">Ilmiy tadqiqotlar</a>
+      <button id="theme-btn">🌙 Tungi</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1 class="section-title">Ilmiy tadqiqot yo'nalishlari</h1>
+    <p class="subtitle">Kafedramiz professor-o'qituvchilari va talabalari quyidagi asosiy ilmiy laboratoriyalar va loyihalar ustida ish olib borishadi.</p>
+
+    <div class="filter-bar">
+      <button class="filter-btn active-filter" onclick="filterResearch('all', this)">Barchasi</button>
+      <button class="filter-btn" onclick="filterResearch('ekologiya', this)">Ekotizimlar</button>
+      <button class="filter-btn" onclick="filterResearch('genetika', this)">Genetika va Evolyutsiya</button>
+      <button class="filter-btn" onclick="filterResearch('suv', this)">Suv resurslari</button>
+    </div>
+
+    <div class="research-grid">
+      <div class="research-card" data-cat="ekologiya">
+        <div class="card-banner bg-1">🧪 Biogeokimyo</div>
+        <div class="info">
+          <span class="cat-tag">EKOTIZIMLAR</span>
+          <h3>Biogeokimyo va Tuproq Ekologiyasi</h3>
+          <p>Tuproq va suv tarkibidagi kimyoviy elementlar aylanishi hamda ularning qishloq xo'jaligi o'simliklariga ta'sirini o'rganish.</p>
+        </div>
+      </div>
+
+      <div class="research-card" data-cat="genetika">
+        <div class="card-banner bg-2">🧬 Evolyutsiya</div>
+        <div class="info">
+          <span class="cat-tag">GENETIKA VA EVOLYUTSIYA</span>
+          <h3>Molekulyar Evolyutsiya Jarayonlari</h3>
+          <p>Turlarning o'zgaruvchan iqlim sharoitlariga moslashish mexanizmlari va populyatsiyalarning genetik xilma-xilligi tahlili.</p>
+        </div>
+      </div>
+
+      <div class="research-card" data-cat="suv">
+        <div class="card-banner bg-3">💧 Gidrobiologiya</div>
+        <div class="info">
+          <span class="cat-tag">SUV RESURSLARI</span>
+          <h3>Chuchuk Suv Havzalari Monitoringi</h3>
+          <p>Farg'ona vodiysi daryolari va suv omborlaridagi biologik xilma-xillikni saqlash hamda suv sifatini baholash.</p>
+        </div>
+      </div>
+
+      <div class="research-card" data-cat="ekologiya">
+        <div class="card-banner bg-4">🌍 Konservatsiya</div>
+        <div class="info">
+          <span class="cat-tag">EKOTIZIMLAR</span>
+          <h3>Biologik Xilma-xillikni Asrash</h3>
+          <p>Qizil kitobga kiritilgan noyob hayvonot va o'simlik turlarini saqlab qolish hamda ekologik muvozanatni tiklash strategiyalari.</p>
+        </div>
+      </div>
+    </div>
+
+    <h2 class="section-title" style="margin-top: 50px;">Kafedra tadqiqotchilari</h2>
+    <div class="faculty-grid">
+      <div class="faculty-card">
+        <div class="avatar">AK</div>
+        <div>
+          <h4>Prof. Alisher Karimov</h4>
+          <span>Kafedra mudiri, Biologiya fanlari doktori</span>
+          <p>Ilmiy yo'nalishi: Ekotizimlar ekologiyasi va iqlim o'zgarishi.</p>
+        </div>
+      </div>
+
+      <div class="faculty-card">
+        <div class="avatar">MY</div>
+        <div>
+          <h4>Dots. Malika Yusupova</h4>
+          <span>PhD, Molekulyar genetika mutaxassisi</span>
+          <p>Ilmiy yo'nalishi: O'simliklar genetikasi va bioinformatika.</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <a href="index.html" class="logo-box" style="margin-bottom: 12px;">
+          <img src="./kuaflogo.jpg" alt="Kokand University" class="ku-official-logo">
+          <div class="dept-title">
+            <span class="uni-name">KOKAND UNIVERSITY</span>
+            <span class="branch-name">Andijon Filiali</span>
+          </div>
+        </a>
+        <p>Ekologiya va Evolyutsion Biologiya Kafedrasi</p>
+      </div>
+      <div class="footer-col">
+        <h4>Tezkor havolalar</h4>
+        <a href="index.html">Asosiy sahifa</a>
+        <a href="academics.html">Ta'lim dasturlari</a>
+        <a href="research.html">Ilmiy tadqiqotlar</a>
+      </div>
+      <div class="footer-col">
+        <h4>Bog'lanish</h4>
+        <p>Manzil: Andijon shahri, O'zbekiston</p>
+        <p>Telefon: +998 (74) 223-45-67</p>
+        <p>Email: ecology@kuaf.uz</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      © 2026 Kokand University Andijon Filiali (KUAF). Barcha huquqlar himoyalangan.
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
